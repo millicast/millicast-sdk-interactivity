@@ -1,6 +1,6 @@
 {
     "name": "@millicast/sdk-interactivity",
-    "version": "0.5.2",
+    "version": "0.6.0",
     "description": "Dolby Millicast Interactivity SDK",
     "main": "dist/millicast-sdk-interactivity.js",
     "scripts": {
