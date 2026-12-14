@@ -1,6 +1,4 @@
-[![Build Package](https://github.com/millicast/millicast-sdk-interactivity/actions/workflows/build-package.yml/badge.svg)](https://github.com/millicast/millicast-sdk-interactivity/actions/workflows/build-package.yml)
-[![Build Documentation](https://github.com/millicast/millicast-sdk-interactivity/actions/workflows/build-documentation.yml/badge.svg)](https://github.com/millicast/millicast-sdk-interactivity/actions/workflows/build-documentation.yml)
-[![Publish Package](https://github.com/millicast/millicast-sdk-interactivity/actions/workflows/publish-package.yml/badge.svg)](https://github.com/millicast/millicast-sdk-interactivity/actions/workflows/publish-package.yml)
+[![Build and Publish Package](https://github.com/millicast/millicast-sdk-interactivity/actions/workflows/ci.yml/badge.svg)](https://github.com/millicast/millicast-sdk-interactivity/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/@millicast/sdk-interactivity)](https://www.npmjs.com/package/@millicast/sdk-interactivity)
 [![GitHub](https://img.shields.io/badge/GitHub-_?logo=GitHub&labelColor=black&color=blue)](https://github.com/millicast/millicast-sdk-interactivity)
 [![Documentation](https://img.shields.io/badge/Documentation-_?logo=readthedocs&labelColor=black&color=blue)](https://millicast.github.io/millicast-sdk-interactivity/)
