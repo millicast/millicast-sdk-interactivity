@@ -27,6 +27,9 @@ jobs:
       - name: Install the dependencies 🧱
         run: npm ci
 
+      - name: Test the package 🔧
+        run: npm run test
+
       - name: Build the package 🔨
         run: npm run build
 
@@ -35,7 +38,7 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: dist
-          path: dist
+          path: packages/sdk-interactivity/dist
           if-no-files-found: error
 
   build-documentation:
@@ -105,7 +108,7 @@ jobs:
         uses: actions/download-artifact@v8
         with:
           name: dist
-          path: dist
+          path: packages/sdk-interactivity/dist
 
       - name: Configure NPMJS 🔧
         uses: actions/setup-node@v7
